@@ -105,7 +105,7 @@
       "sharp": "0.35.3"
     },
     "postcss": "8.5.25",
-    "protobufjs": "7.6.5",
+    "protobufjs": "7.6.6",
     "picomatch@>=4.0.0": "4.0.4",
     "picomatch@<3.0.0": "2.3.2",
     "path-to-regexp@<0.1.13": "0.1.13",
