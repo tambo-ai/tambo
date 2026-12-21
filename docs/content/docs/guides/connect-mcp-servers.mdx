@@ -146,6 +146,27 @@ For API key-based servers:
 </TamboProvider>
 ```
 
+### Keyless Public Servers
+
+To test `TamboProvider` without provisioning OAuth or API keys, you can point it at a keyless, CORS-enabled Streamable HTTP endpoint such as [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) (`12` read-only, Zero-PHI medical reference and calculator tools):
+
+```tsx
+<TamboProvider
+  projectKey={process.env.NEXT_PUBLIC_TAMBO_API_KEY}
+  mcpServers={[
+    {
+      url: "https://healthvietnam.com/mcp",
+      serverKey: "healthvietnam",
+      transport: MCPTransport.HTTP,
+    },
+  ]}
+>
+  {children}
+</TamboProvider>
+```
+
+For server-side dashboard connections to public endpoints protected by bot/WAF rules, include a descriptive `User-Agent` entry in custom headers (for example, `User-Agent: tambo-mcp/1.0`).
+
 ## Testing Your Connection
 
 After connecting an MCP server, verify it's working:
