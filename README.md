@@ -1,5 +1,5 @@
-> **Tambo Cloud is shutting down.** New signups are closed. Tambo Cloud keeps running until **October 31, 2026**, after which the hosted API stops responding; user data is deleted November 30, 2026. [Read the announcement](https://tambo.co/blog/posts/tambo-is-shutting-down).
-> Tambo is open source and self-hostable: see [SELF-HOSTING.md](./SELF-HOSTING.md) to keep running it yourself.
+> **This repository is archived. Tambo Cloud shut down on October 31, 2026.** The hosted API is no longer running and user data was deleted on November 30, 2026. [Read the announcement](https://tambo.co/blog/posts/tambo-is-shutting-down).
+> Tambo is open source and self-hostable: see [SELF-HOSTING.md](./SELF-HOSTING.md) to run it yourself.
 > The team is now building [Charming](https://usecharming.com), a collaborative cloud for apps built with any AI agent.
 
 <div align="center">
@@ -70,7 +70,7 @@ cd my-tambo-app
 npm run dev
 ```
 
-**Tambo Cloud** is the hosted backend; new signups are closed and it shuts down October 31, 2026 ([announcement](https://tambo.co/blog/posts/tambo-is-shutting-down)). **Self-hosted** runs on your own infrastructure; see [SELF-HOSTING.md](./SELF-HOSTING.md).
+**Tambo Cloud** was the hosted backend; it shut down on October 31, 2026 ([announcement](https://tambo.co/blog/posts/tambo-is-shutting-down)). **Self-hosted** runs on your own infrastructure; see [SELF-HOSTING.md](./SELF-HOSTING.md).
 
 Check out the [pre-built component library](https://ui.tambo.co) for agent and generative UI primitives:
 
